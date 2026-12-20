@@ -1,13 +1,22 @@
-# Cpluspluss-Program
+# The Gaming Room | Software Design (CS-230)
 
-In this course, I worked with a client called The Gaming Room, who wanted to expand their existing Android game, Draw It or Lose It, into a web-based application that could run across multiple platforms. The goal was to design a system that could support multiple teams and players while ensuring that names remained unique and that the system could scale efficiently. The application also needed to follow specific software design patterns, such as using a singleton structure for the game service and ensuring efficient searching through collections.
+**Jamir Nelson** · B.S. Computer Science · Southern New Hampshire University
 
-One area I believe I did particularly well in was clearly organizing and explaining the structure of the application in the software design document. I was able to describe how the different components of the system worked together, especially in the domain model and recommendations sections. I also did a good job applying object-oriented programming concepts such as inheritance, encapsulation, and abstraction, which helped make the design more efficient and easier to understand.
+A cross-platform software design case study examining how an Android game could be adapted into a web-based service.
 
-Working through the design document before coding was very helpful because it allowed me to think through the structure of the application ahead of time. Instead of jumping straight into writing code, I was able to plan how the classes would interact, how data would be managed, and how design patterns would be applied. This made the coding process smoother and helped prevent mistakes that could have come from poor planning.
+**Focus:** object-oriented design · platform evaluation · design patterns · scalability
 
-If I could revise one part of my work, I would improve the evaluation section of the document. Earlier in the process, I confused design constraints with system requirements, which affected how I described certain aspects of the platforms. If I were to improve it, I would focus more on clearly separating limitations from system goals and providing deeper analysis when comparing platforms.
+## Featured artifact
 
-When interpreting the user’s needs, I focused on understanding the client’s main goals, such as scalability, performance, and usability across multiple platforms. I translated these needs into technical decisions, like choosing a client-server architecture and using design patterns that support efficiency and consistency. Considering the user’s needs is important because the success of any software depends on how well it meets those expectations. If the design does not align with what users need, the application will not be effective.
+[Software design document](CS%20230%20Project%20Three%20%20Software%20Design%20.docx)
 
-My approach to designing software involved breaking the system down into smaller components and focusing on how each part contributes to the overall functionality. I used diagrams, structured planning, and design patterns to guide my decisions. In the future, I would continue using these strategies, along with more testing and validation early in the design process, to improve both accuracy and efficiency when developing similar applications.
+## Design highlights
+
+- A client-server approach for multiple platforms.
+- Domain modeling for games, teams, and players.
+- Singleton pattern to manage game service state and unique names.
+- Comparative analysis of platform constraints and requirements.
+
+The project demonstrates architectural planning before development, with an emphasis on maintainable components and stakeholder needs. [Read the extended reflection](docs/Reflection.md).
+
+**Scope:** academic design proposal, not a recreation or deployed version of the game.
