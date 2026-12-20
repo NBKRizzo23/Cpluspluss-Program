@@ -1,4 +1,4 @@
-# Cpluspluss-Program
+# The Gaming Room · Design reflection
 
 In this course, I worked with a client called The Gaming Room, who wanted to expand their existing Android game, Draw It or Lose It, into a web-based application that could run across multiple platforms. The goal was to design a system that could support multiple teams and players while ensuring that names remained unique and that the system could scale efficiently. The application also needed to follow specific software design patterns, such as using a singleton structure for the game service and ensuring efficient searching through collections.
 
